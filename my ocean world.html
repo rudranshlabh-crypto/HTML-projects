@@ -1,0 +1,118 @@
+<html lang="en">
+
+<head>
+    <title>Ocean World</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <style>
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">🌊 Ocean World</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#animals">Sea Animals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#conservation">Conservation</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5" id="animals">
+        <header class="text-center mb-4">
+            <h1 class="display-5 fw-bold text-primary">Explore Marine Life</h1>
+            <p class="lead text-muted">Discover fascinating creatures from the depths of our oceans.</p>
+        </header>
+
+        <div class="d-flex justify-content-center align-items-center gap-3 my-4" id="loadingSection">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <div class="spinner-grow text-info" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <span class="text-muted fw-semibold">Fetching deep-sea data...</span>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-3 g-4 my-3">
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://unsplash.com" class="card-img-top" alt="Sea Turtle">
+                    <div class="card-body">
+                        <h5 class="card-title">Green Sea Turtle</h5>
+                        <p class="card-text">Known for their streamlined shells and long-distance migrations across
+                            tropical and subtropical oceans.</p>
+                    </div>
+                    <div class="card-footer bg-white border-top-0">
+                        <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://unsplash.com" class="card-img-top" alt="Clownfish">
+                    <div class="card-body">
+                        <h5 class="card-title">Ocellaris Clownfish</h5>
+                        <p class="card-text">Brightly colored reef dwellers that form symbiotic relationships with sea
+                            anemones for protection.</p>
+                    </div>
+                    <div class="card-footer bg-white border-top-0">
+                        <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://unsplash.com" class="card-img-top" alt="Bottlenose Dolphin">
+                    <div class="card-body">
+                        <h5 class="card-title">Bottlenose Dolphin</h5>
+                        <p class="card-text">Highly intelligent marine mammals famous for their playful behavior,
+                            echolocation, and social pods.</p>
+                    </div>
+                    <div class="card-footer bg-white border-top-0">
+                        <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav aria-label="Sea animals page navigation" class="mt-5">
+            <ul class="pagination justify-content-center">
+                <li class="page-item disabled">
+                    <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Previous</a>
+                </li>
+                <li class="page-item active" aria-current="page">
+                    <a class="page-link" href="#">1</a>
+                </li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                    <a class="page-link" href="#">Next</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <script src="https://jsdelivr.net"></script>
+</body>
+
+</html>

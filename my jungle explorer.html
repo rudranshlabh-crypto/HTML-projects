@@ -1,0 +1,178 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Jungle Explorer</title>
+        <link href="https://jsdelivr.net" rel="stylesheet" />
+        <style>
+            body {
+                position: relative;
+                scroll-behavior: smooth;
+            }
+
+            .carousel-item img {
+                height: 450px;
+                object-fit: cover;
+                filter: brightness(80%);
+            }
+
+            section {
+                padding: 80px 0;
+                min-height: 75vh;
+            }
+        </style>
+    </head>
+
+    <body data-bs-spy="scroll" data-bs-target="#jungleNavbar" data-bs-offset="70" tabindex="0">
+
+        <nav id="jungleNavbar" class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#home">🌿 Jungle Explorer</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto nav-pills">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#wildlife">Wildlife</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#expeditions">Expeditions</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#conservation">Conservation</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <header id="home">
+            <div id="jungleCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#jungleCarousel" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#jungleCarousel" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#jungleCarousel" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://unsplash.com" class="d-block w-100" alt="Dense tropical rainforest canopy" />
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2>Into the Emerald Canopy</h2>
+                            <p>Discover the untouched beauty of the world's oldest rainforests.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="https://unsplash.com" class="d-block w-100" alt="Waterfall hidden inside a lush jungle" />
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2>Hidden Jungle Waterfalls</h2>
+                            <p>Follow winding rivers to breathtaking cascades deep in the wild.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="https://unsplash.com" class="d-block w-100" alt="Exotic jungle wildlife" />
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2>Exotic Rainforest Wildlife</h2>
+                            <p>Encounter vibrant birds, elusive big cats, and rare plant species.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#jungleCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#jungleCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </header>
+
+        <section id="wildlife" class="bg-light">
+            <div class="container">
+                <h2 class="text-success fw-bold mb-4">Jungle Wildlife</h2>
+                <p class="lead">
+                    Tropical jungles cover less than 6% of Earth's land surface yet house over half of all known plant and
+                    animal species.
+                </p>
+                <div class="row g-4 mt-3">
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title text-success">Canopy Dwellers</h5>
+                                <p class="card-text">Macaws, toucans, and spider monkeys thrive high above the forest floor
+                                    among sunlit branches.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title text-success">Forest Floor Predators</h5>
+                                <p class="card-text">Jaguars and ocelots silently navigate dense undergrowth using
+                                    camouflage and keen senses.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <h5 class="card-title text-success">Amphibians & Insects</h5>
+                                <p class="card-text">Poison dart frogs and morpho butterflies add bursts of color to humid
+                                    jungle ecosystems.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="expeditions" class="bg-white">
+            <div class="container">
+                <h2 class="text-success fw-bold mb-4">Guided Expeditions</h2>
+                <p class="lead">
+                    Plan your next adventure with local trackers and experienced rainforest biologists.
+                </p>
+                <ul class="list-group list-group-flush mt-3">
+                    <li class="list-group-item"><strong>Amazon River Trek:</strong> 5-day boat and trail expedition
+                        exploring flooded forests.</li>
+                    <li class="list-group-item"><strong>Cloud Forest Canopy Walk:</strong> Traverse suspension bridges high
+                        in the misty treetops.</li>
+                    <li class="list-group-item"><strong>Night Safari:</strong> Discover nocturnal frogs, owls, and
+                        bioluminescent fungi after dusk.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="conservation" class="bg-light">
+            <div class="container">
+                <h2 class="text-success fw-bold mb-4">Rainforest Conservation</h2>
+                <p class="lead">
+                    Protecting tropical ecosystems helps regulate global climate, preserve freshwater sources, and safeguard
+                    indigenous communities.
+                </p>
+                <p>
+                    Every expedition supports reforestation initiatives and wildlife corridor protection programs around the
+                    world.
+                </p>
+            </div>
+        </section>
+
+        <footer class="bg-success text-white text-center py-3">
+            <p class="mb-0">&copy; 2026 Jungle Explorer. Built with Bootstrap 5.</p>
+        </footer>
+
+        <script src="https://jsdelivr.net"></script>
+    </body>
+</html>

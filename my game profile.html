@@ -1,0 +1,65 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+        <h1>My Game Profile</h1>
+        <button onclick="showprofile()">Show Profile</button>
+
+        <div>Name: <span id="name"></span></div>
+        <div>Score: <span id="score"></span></div>
+        <div>Top Score: <span id="record"></span></div>
+        <div>Rank: <span id="rank"></span></div>
+        <div>Greeting: <span id="greeting"></span></div>
+        <div>Stars: <span id="stars"></span></div>
+        <div>Bonus level: <span id="bonus"></span></div>
+        <div>Team name: <span id="team"></span></div>
+
+        <script>
+            function showprofile() {
+                let name = "Rudransh";
+                let myscore = 99999999;
+                let highscore = 99999999999;
+                let bonus = null;
+                let team;
+
+                let ismytopscore = myscore == highscore;
+
+                let rank;
+                if (myscore >= 1000) {
+                    rank = "Hacker";
+                } else if (myscore >=500) {
+                    rank = "Pro";
+                } else {
+                    rank = "Noob";
+                }
+
+                let hour = new Date().getHours();
+                let greeting;
+                if (hour < 12) {
+                    greeting = "good morning";
+                } else if (hour < 17) {
+                    greeting = "good afternoon";
+                } else {
+                    greeting = "good evening";
+                }
+
+                let stars = "";
+                let count = 0;
+                while (count < 5) {
+                    stars = stars + "********** ";
+                    count = count + 10;
+                }
+
+                document.getElementById("name").innerHTML = name;
+                document.getElementById("score").innerHTML = myscore + " out of " + highscore;
+                document.getElementById("record").innerHTML = istopscore;
+                document.getElementById("rank").innerHTML = rank;
+                document.getElementById("greeting").innerHTML = greeting;
+                document.getElementById("stars").innerHTML = stars;
+                document.getElementById("bonus").innerHTML = bonus;
+                document.getElementById("team").innerHTML = team;
+            }
+        </script>
+    </body>
+</html>
